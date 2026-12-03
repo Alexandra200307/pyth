@@ -1,0 +1,3 @@
+PS C:\Users\Пользователь\Desktop\ht8> cd C:\Users\Пользователь\Desktop\ht8
+>> python ht8_1.py
+Крестов (1 0 1 / 0 0 0 / 1 0 1): 4

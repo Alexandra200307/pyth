@@ -1,0 +1,3 @@
+PS C:\Users\Пользователь\Desktop\ht8> cd C:\Users\Пользователь\Desktop\ht8
+>> python ht8.py  
+5
